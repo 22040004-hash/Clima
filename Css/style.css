@@ -1,0 +1,103 @@
+/* ===== Fuente elegante ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ===== Estilos generales ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #1e1b32, #0d0911);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Animación de entrada global */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Título ===== */
+h1 {
+    margin-top: 50px;
+    font-size: 3rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 12px rgba(87, 132, 255, 0.6);
+    font-weight: 600;
+    animation: fadeInUp 1s ease forwards;
+}
+
+/* ===== Caja de búsqueda ===== */
+.inputCity {
+    padding: 14px 20px;
+    width: 260px;
+    border-radius: 35px;
+    border: none;
+    outline: none;
+    margin-top: 25px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.07);
+    color: #fff;
+    backdrop-filter: blur(8px);
+    box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.1),
+                0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+.inputCity::placeholder {
+    color: #ccc;
+    letter-spacing: 1px;
+}
+
+.inputCity:focus {
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 12px rgba(87, 132, 255, 0.7);
+    transform: scale(1.03);
+}
+
+/* ===== Botón ===== */
+#btn {
+    margin-left: 12px;
+    padding: 14px 28px;
+    border-radius: 35px;
+    border: none;
+    background: linear-gradient(135deg, #3a2ea1, #6a5cf5);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    animation: fadeInUp 1.4s ease forwards;
+}
+
+#btn:hover {
+    background: linear-gradient(135deg, #5246c7, #887aff);
+    transform: scale(1.08);
+    box-shadow: 0 0 16px rgba(136, 122, 255, 0.9);
+}
+
+/* ===== Contenedor resultados ===== */
+#container {
+    margin-top: 45px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 28px;
+    border-radius: 20px;
+    width: 340px;
+    text-align: center;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6),
+                inset 0 0 12px rgba(255, 255, 255, 0.05);
+    transition: 0.4s ease;
+    animation: fadeInUp 1.6s ease forwards;
+}
+
+#container:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.7),
+                0 0 20px rgba(87, 132, 255, 0.6);
+}
